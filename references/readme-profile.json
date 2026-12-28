@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 087｜Red-Thread Relationship Map: translates the subject, outline, structure and story of a photo into a physical string-based systems map — key contours, turns, directions and positions become small pin nodes on a natural white board, joined by real vermilion, coral or warm-red string into radiating, converging and polygonal links whose emergent geometry still hints at the original subject — dense at one core node and looser toward the edges, with pin shadows, string slack, crossings, paper tags and a few small hand-lettered research-note annotations, arrows and circles, plus small accents from the photo on pins or tags and plenty of empty board. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-087 or asks for red string map, pin-and-thread node-link art or research-wall relationship diagram from a photo.",
-  "short_description": "红线关系图：把照片拆成图钉节点，用朱红线绳在白纸板上连成一张可触摸的关系系统图",
+  "short_description": "朱红几何网·节点映射·手工绕线画：把照片拆成图钉节点，用朱红线绳在白纸板上连成一张可触摸的关系系统图",
   "zh-CN": {
-    "name": "红线关系图",
+    "name": "朱红几何网·节点映射·手工绕线画",
+    "old_name": "红线关系图",
+    "open": "你试过拿图钉和红棉线，重做一张图吗？它在纸板上按关键点钉上圆钉，拉出一张鲜红的细网，旁边还贴着毛边纸条。",
+    "points": [
+      {
+        "title": "花心紧，花瓣松",
+        "text": "蓝天白花那张，花心钉着一小圈圆钉，红棉线在中间缠成厚厚一团，往外拉到花瓣边沿却越分越稀。中间缠得紧，显得沉；外圈露着大块底纸，花瓣自然就轻了。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "指尖接住了整张红网",
+        "text": "举花的手那张，粗纹纸板上用铅笔细线画了一只手，指尖捏着一颗金圆钉，红棉线就从这儿拉向真的花叶。平面的线条和立体的钉线在指尖对上了头，整枝花就像刚被举起来。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "图钉别随手钉，钉在拐弯和分叉的地方：花瓣尖、叶子根、手指头。这几处定住了，中间全拉直线也认得出来，像几颗星星连成了一只熊。家里的猫也能钉：耳尖、鼻头、尾巴梢。",
+    "trick_prompt": "浅色厚纸板留足空白，将主体拆成图钉节点，用朱红棉线拉出中心密外围疏的连线网，带钉影与手写纸签。",
+    "when": "能拆出部件或者关系的照片都能用：一枝带叶的花、一杯加料冷饮，或者摆着几样小物的桌面。",
     "tagline": "把照片拆成一枚枚图钉，用朱红线绳连成一张看得见的关系地图。",
     "look": "画面不直接画出原物，而是把它的关键轮廓、转折、动作方向和位置变成一枚枚小图钉，钉在自然白的纸板上，再用真实的朱红、珊瑚红或暖红线绳连起来。线绳按原图的方向和远近放射、聚合、组成三角和多边形，连出的几何形隐约能看出原来的主体。中心一个核心节点处最密，往外逐渐稀疏，留出大片空板；看得见针脚阴影、线的松紧、交叉遮挡和纸质小标签。节点旁和交汇处有细小、松弛的手写注释、箭头和圈注，像研究笔记。",
     "traits": ["图钉节点", "朱红线绳", "关系映射", "涌现几何", "手写注释", "中心密外围疏"],
