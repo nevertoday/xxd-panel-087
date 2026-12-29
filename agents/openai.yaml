@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-087"
   short_description: "朱红几何网·节点映射·手工绕线画：把照片拆成图钉节点，用朱红线绳在白纸板上连成一张可触摸的关系系统图"
-  default_prompt: "Use $xxd-panel-087 to turn my photo into Red-Thread Relationship Map artwork."
+  default_prompt: "Use $xxd-panel-087 to turn my photo into Vermilion Geometric Web artwork."
 
 policy:
   allow_implicit_invocation: true

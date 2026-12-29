@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 087｜Red-Thread Relationship Map: translates the subject, outline, structure and story of a photo into a physical string-based systems map — key contours, turns, directions and positions become small pin nodes on a natural white board, joined by real vermilion, coral or warm-red string into radiating, converging and polygonal links whose emergent geometry still hints at the original subject — dense at one core node and looser toward the edges, with pin shadows, string slack, crossings, paper tags and a few small hand-lettered research-note annotations, arrows and circles, plus small accents from the photo on pins or tags and plenty of empty board. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-087 or asks for red string map, pin-and-thread node-link art or research-wall relationship diagram from a photo.",
+  "skill_description": "XXD Panel 087｜Vermilion Geometric Web · Node Mapping · String Art: translates the subject, outline, structure and story of a photo into a physical string-based systems map — key contours, turns, directions and positions become small pin nodes on a natural white board, joined by real vermilion, coral or warm-red string into radiating, converging and polygonal links whose emergent geometry still hints at the original subject — dense at one core node and looser toward the edges, with pin shadows, string slack, crossings, paper tags and a few small hand-lettered research-note annotations, arrows and circles, plus small accents from the photo on pins or tags and plenty of empty board. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-087 or asks for red string map, pin-and-thread node-link art or research-wall relationship diagram from a photo.",
   "short_description": "朱红几何网·节点映射·手工绕线画：把照片拆成图钉节点，用朱红线绳在白纸板上连成一张可触摸的关系系统图",
   "zh-CN": {
     "name": "朱红几何网·节点映射·手工绕线画",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Red-Thread Relationship Map",
+    "name": "Vermilion Geometric Web · Node Mapping · String Art",
+    "old_name": "Red-Thread Relationship Map",
+    "open": "Ever tried rebuilding a picture with map pins and red cotton thread? It sets round pins at key points on cardboard, stretches a fine, bright vermilion web between them, and sticks torn-edge paper labels alongside.",
+    "points": [
+      {
+        "title": "Tight centre, loose petals",
+        "text": "In the picture of a white flower against a blue sky, a small ring of round pins sits at the centre, wrapped thickly in red cotton thread. As the thread stretches out to the petal edges, the web opens up and grows sparser. The tight centre feels heavy, while the large patches of bare cardboard around the rim make the petals feel light.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Fingertips catch the red web",
+        "text": "In the picture of a hand holding a flower, that hand appears in fine pencil lines on textured cardboard. The fingertips pinch a single round gold pin, and red cotton thread stretches from there out to the real flower and leaves. Flat pencil lines meet the real pin and thread right at the fingertips, making the whole stem look as if it has just been lifted up.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "Don't place map pins at random. Put them where a shape bends or splits: petal tips, leaf bases, fingertips. Once those key nodes are pinned down, straight lines between them are enough to recognise the shape, like a few stars joined into a bear constellation. You can map a cat at home the same way: ear tips, nose, and tail tip.",
+    "trick_prompt": "Pale, thick cardboard with generous whitespace, mapping the subject at key nodes marked with map pins and connected by a web of vermilion cotton thread, dense at the centre and sparse around the edges, with pin shadows and handwritten paper labels.",
+    "when": "Any photo you can break into parts or relationships works well: a flower stem with leaves, a cold drink with toppings, or a tabletop with a few small objects.",
     "tagline": "Breaks your photo into pins and links them with vermilion string into a map of how its parts relate.",
     "look": "The original is not drawn directly. Its key contours, turns, directions of movement and positions become small pins on natural white board, joined by real vermilion, coral or warm-red string. The strings radiate, converge and form triangles and polygons following the photo's directions and distances, and the geometry that emerges still hints at the original subject. Lines are densest around one core node and thin out toward the edges, leaving plenty of bare board, with visible pin shadows, slack and taut string, crossings and small paper tags. Small, loose handwritten notes, arrows and circles sit beside nodes and at crossings, like research notes.",
     "traits": ["Pin nodes", "Vermilion string", "Relationship mapping", "Emergent geometry", "Handwritten notes", "Dense centre, loose edges"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "赤い糸の関係図",
-    "tagline": "写真を一本一本の画鋲に分け、朱色の糸でつないで、部分どうしの関係が見える地図にします。",
+    "name": "朱赤の幾何学ネット・ノードマッピング・糸かけアート",
+    "old_name": "赤い糸の関係図",
+    "open": "画鋲と赤い綿糸で、1枚の絵を作り直したことはありますか。厚紙の要所に丸い画鋲を刺し、鮮やかな朱赤の細い糸のネットを張り巡らせて、端をちぎった紙ラベルを添えています。",
+    "points": [
+      {
+        "title": "花芯はぎゅっと、花びらはゆるく",
+        "text": "青空と白い花の1枚は、花芯に丸い画鋲を小さな輪のように刺し、朱赤の綿糸を真ん中で分厚い塊になるまで絡めています。そこから花びらの縁へ向かって伸びる糸は、外側へ行くほどまばらに広がります。中心をぎゅっと巻いたことで重みが生まれ、外周に地の厚紙が広くのぞいているぶん、花びらが自然と軽く見えます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "指先が受け止める赤いネット",
+        "text": "花を掲げる手の1枚は、ざらっとした厚紙に鉛筆の細い線画で描かれた手が、指先で金色の丸い画鋲を1つつまんでいます。朱赤の綿糸はそこから本物の花や葉へと張られています。平面の線画と立体の画鋲・糸が指先でぴたりと合うので、1本の花がたった今持ち上げられたように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "画鋲はなんとなく刺さず、輪郭が曲がるところや枝分かれするところに刺します。花びらの先、葉の付け根、指先などです。ここさえ決まれば、あいだをぜんぶ直線で結んでも、何の絵かちゃんと伝わります。星をいくつかつなぐと熊に見えるのと同じです。家の猫でも、耳の先、鼻先、しっぽの先を押さえるだけで作れます。",
+    "trick_prompt": "明るい色の厚紙に余白をたっぷり取り、主体を画鋲のノードに分解。朱赤の綿糸で中心は密・外側は疎なネットを張り、画鋲の影と手書きの紙ラベルを添える。",
+    "when": "パーツや関係性に分解できる写真なら何でも使えます。葉の付いた花1本、トッピング入りの冷たい飲み物1杯、小物をいくつか並べたテーブルなどです。",
+    "tagline": "写真を1つ1つの画鋲に分解し、朱赤の綿糸でつないで、関係性が見える1枚の地図にします。",
     "look": "元の姿をそのまま描くのではなく、大事な輪郭、曲がり角、動きの向き、位置を小さな画鋲に変えて自然な白のボードに刺し、本物の朱色、コーラルレッド、暖かい赤の糸でつなぎます。糸は写真の向きや遠近に沿って放射し、集まり、三角形や多角形をつくり、浮かび上がる幾何学形から元の主役がうっすら読み取れます。中心の一つの節点のまわりがいちばん密で、外へ行くほどまばらになり、何もないボードが広く残ります。針の影、糸の張りとたるみ、交差、紙の小さなタグが見え、節点のそばや交点には、研究ノートのような小さくゆるい手書きのメモ、矢印、丸囲みが入ります。",
-    "traits": ["画鋲の節点", "朱色の糸", "関係のマッピング", "立ち現れる幾何学", "手書きの注記", "中心は密、外側は疎"],
+    "traits": ["画鋲のノード", "朱赤の綿糸", "関係性のマッピング", "浮かび上がる幾何学", "手書きの紙ラベル", "中心は密、外側は疎"],
     "good": [
       "構造や向きがはっきりした主役：橋、大きな木、自転車、塔",
       "関係がはっきりした場面：手をつなぐ二人、ボールを追う犬、ホームで電車を待つ人",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "붉은 실 관계도",
-    "tagline": "사진을 압정 하나하나로 나누고 주홍 실로 이어, 부분들의 관계가 보이는 지도로 만듭니다.",
+    "name": "주홍 기하학 그물 · 노드 매핑 · 수작업 스트링 아트",
+    "old_name": "붉은 실 관계도",
+    "open": "압정과 붉은 면실로 그림을 다시 만들어 본 적 있나요? 판지의 핵심 지점에 둥근 압정을 꽂고 선명한 붉은 실을 당겨 가느다란 그물을 만든 뒤, 옆에 가장자리가 거친 종이 라벨까지 붙여 뒀어요.",
+    "points": [
+      {
+        "title": "꽃술은 촘촘하게, 꽃잎은 성글게",
+        "text": "파란 하늘의 흰 꽃을 옮긴 그림을 보면, 꽃술 둘레에 둥근 압정이 작은 원 모양으로 꽂혀 있어요. 붉은 면실이 한가운데에 두툼한 뭉치로 감겨 있다가 바깥쪽 꽃잎 가장자리로 뻗을수록 점점 성글어지죠. 가운데는 촘촘히 감겨 묵직해 보이고, 바깥쪽은 바탕 종이가 넓게 드러나 있어 꽃잎이 절로 가벼워 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "붉은 그물을 통째로 받아 든 손끝",
+        "text": "꽃을 든 손을 옮긴 그림을 보면, 결이 거친 판지 위에 가는 연필 선으로 손을 그려 넣었어요. 손끝으로 금색 둥근 압정 하나를 집고 있고, 붉은 면실이 바로 거기서 진짜 꽃과 잎으로 뻗어 나가요. 평면의 선이 손끝에서 입체적인 압정과 실에 딱 맞물리면서, 꽃가지 전체가 방금 들린 듯 보여요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "압정은 아무 데나 꽂지 말고 꺾이거나 갈라지는 곳에 꽂아 보세요. 꽃잎 끝, 잎 밑동, 손가락 끝 같은 곳이요. 이 몇 군데만 잡아 두면 사이를 모두 직선으로 이어도 뭔지 알아볼 수 있어요. 별 몇 개를 이으면 곰 모양이 되는 것처럼요. 집에 있는 고양이 사진에도 이렇게 압정을 꽂아 볼 수 있어요. 귀 끝, 코끝, 꼬리 끝에요.",
+    "trick_prompt": "여백을 넉넉히 남긴 밝은 색 두꺼운 판지, 피사체를 압정 노드로 분해하고 주홍색 면실로 중심은 촘촘하고 바깥은 성글게 당겨 이은 연결망, 압정 그림자와 손글씨 종이 라벨 포함",
+    "when": "구성 요소를 나누거나 관계를 짚어 볼 수 있는 사진이라면 다 쓸 수 있어요. 잎 달린 꽃가지 하나, 토핑을 넣은 차가운 음료 한 잔, 작은 소품 몇 개가 놓인 테이블 위 같은 사진이요.",
+    "tagline": "사진을 압정 하나하나로 풀어내고 주홍색 면실로 이어, 관계가 눈에 보이는 지도로 만듭니다.",
     "look": "원래 모습을 그대로 그리지 않고, 핵심 윤곽, 꺾이는 곳, 움직임의 방향, 위치를 작은 압정으로 바꿔 자연스러운 흰 판지에 꽂은 뒤 진짜 주홍, 코랄 레드, 따뜻한 빨간 실로 잇습니다. 실은 사진의 방향과 거리감을 따라 퍼지고 모이며 삼각형과 다각형을 만들고, 그렇게 떠오른 기하 형태에서 원래 주인공이 어렴풋이 읽힙니다. 중심의 핵심 노드 주변이 가장 촘촘하고 바깥으로 갈수록 성기며, 빈 판지가 넓게 남습니다. 핀 그림자, 실의 팽팽함과 느슨함, 교차, 작은 종이 태그가 보이고, 노드 옆과 교차점에는 연구 노트 같은 작고 느슨한 손글씨 메모, 화살표, 동그라미가 들어갑니다.",
-    "traits": ["압정 노드", "주홍 실", "관계 매핑", "떠오르는 기하", "손글씨 주석", "중심은 촘촘, 바깥은 성기게"],
+    "traits": ["압정 노드", "주홍색 면실", "관계 매핑", "자연스레 생겨나는 기하학적 형태", "손글씨 라벨", "중심은 촘촘하고 바깥은 성긴 구성"],
     "good": [
       "구조와 방향감이 강한 주인공: 다리, 큰 나무, 자전거, 탑",
       "관계가 분명한 장면: 손잡은 두 사람, 공을 쫓는 강아지, 플랫폼에서 기다리는 사람",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "خريطة العلاقات بالخيط الأحمر",
-    "tagline": "يفكّك صورتك إلى دبابيس ويربطها بخيط قرمزي في خريطة تُظهر كيف تترابط أجزاؤها.",
+    "name": "شبكة هندسية قرمزية · خريطة العُقَد · لوحة خيوط يدوية",
+    "old_name": "خريطة العلاقات بالخيط الأحمر",
+    "open": "هل جرّبت أن تعيد بناء صورة بدبابيس وخيط قطني أحمر؟ يثبّت هذا الأسلوب دبابيس دائرية على لوح كرتون عند النقاط الأساسية، ويشدّ بينها شبكة رفيعة بلون قرمزي زاهٍ، وإلى جانبها شرائط ورقية بحواف ممزقة.",
+    "points": [
+      {
+        "title": "قلب كثيف وبتلات متباعدة الخيوط",
+        "text": "في صورة الزهرة البيضاء أمام السماء الزرقاء، ثُبّتت حلقة صغيرة من الدبابيس الدائرية في قلب الزهرة، والتفّ الخيط القطني الأحمر في الوسط ليصنع كتلة سميكة. وكلما امتدت الخيوط نحو حواف البتلات تباعدت أكثر فأكثر. اللفّ الكثيف في المنتصف يعطي ثقلاً، بينما تترك الخيوط المتباعدة مساحات واسعة من الكرتون ظاهرة عند الأطراف، فتبدو البتلات خفيفة بطبيعة الحال.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "أطراف الأصابع تمسك بالشبكة كلها",
+        "text": "في صورة اليد التي ترفع زهرة، رُسمت يد بخطوط رفيعة بقلم الرصاص على لوح كرتون خشن الملمس. تمسك أطراف الأصابع بدبوس دائري ذهبي واحد، ومنه تمتد الخيوط القطنية الحمراء نحو الزهرة وأوراقها الحقيقية. عند تلك النقطة تلتقي الخطوط المسطحة بالدبوس والخيوط المجسّمة، فيبدو غصن الزهرة كلّه كأنه رُفع للتوّ.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "لا تثبّت الدبابيس عشوائياً، بل ضعها عند الانحناءات ونقاط التفرّع: أطراف البتلات، وقواعد أوراق النبات، ورؤوس الأصابع. متى ثُبّتت هذه العقد، يبقى الشكل واضحاً حتى لو وُصلت بخطوط مستقيمة فقط، تماماً مثل بضعة نجوم تُربط معاً فتصنع صورة دب. ويمكن تطبيق الفكرة نفسها على قطّة البيت: طرفا الأذنين، وطرف الأنف، وطرف الذيل.",
+    "trick_prompt": "لوح كرتون سميك بلون فاتح مع فراغ واسع، يُفكّك العنصر الرئيسي إلى عقد من الدبابيس، وتُشدّ بينها شبكة توصيل من خيط قطني أحمر قرمزي، كثيفة في المركز ومتباعدة الخيوط عند الأطراف، مع ظلال الدبابيس وملصقات ورقية مكتوبة يدوياً.",
+    "when": "تصلح هذه الطريقة لأي صورة يمكن تفكيكها إلى أجزاء أو علاقات: غصن زهرة بأوراقه، أو كوب مشروب بارد مع إضافات، أو سطح طاولة عليه بضعة أغراض صغيرة.",
+    "tagline": "يفكّك الصورة إلى دبابيس، ويشدّ بينها خيطاً قرمزياً يرسم خريطة مرئية للعلاقات.",
     "look": "لا يُرسم الأصل مباشرة، بل تتحول محيطاته الأساسية وانعطافاته واتجاهات حركته ومواضعه إلى دبابيس صغيرة مغروسة في لوح أبيض طبيعي، تربطها خيوط حقيقية بلون القرمزي أو الأحمر المرجاني أو الأحمر الدافئ. تنتشر الخيوط وتتجمّع وتشكّل مثلثات ومضلعات وفق اتجاهات الصورة ومسافاتها، وتوحي الهندسة الناشئة بالعنصر الأصلي. تكون الخطوط أكثف حول عقدة محورية واحدة وتتخفف نحو الأطراف، تاركة مساحة واسعة من اللوح الفارغ، مع ظلال الدبابيس وارتخاء الخيوط وشدّها وتقاطعاتها وبطاقات ورقية صغيرة. وتجاور العقدَ ونقاطَ التقاطع ملاحظاتٌ صغيرة مرتخية بخط اليد وأسهم ودوائر، كملاحظات باحث.",
-    "traits": ["عقد من الدبابيس", "خيط قرمزي", "رسم العلاقات", "هندسة ناشئة", "ملاحظات بخط اليد", "مركز كثيف وأطراف متخففة"],
+    "traits": ["عُقَد من الدبابيس", "خيط قرمزي", "رسم خريطة العلاقات", "هندسة تتشكّل من ربط العُقَد", "ملاحظات مكتوبة يدوياً", "خيوط كثيفة في المركز ومتباعدة عند الأطراف"],
     "good": [
       "عناصر ذات بنية واتجاه قويين: جسر، شجرة كبيرة، دراجة، برج",
       "مشاهد فيها علاقة واضحة: شخصان يتشابكان الأيدي، كلب يطارد كرة، شخص ينتظر على رصيف محطة",

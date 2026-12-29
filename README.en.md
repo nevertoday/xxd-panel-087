@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 087｜Red-Thread Relationship Map
+# XXD Panel 087｜Vermilion Geometric Web · Node Mapping · String Art
 
 **Breaks your photo into pins and links them with vermilion string into a map of how its parts relate.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever tried rebuilding a picture with map pins and red cotton thread? It sets round pins at key points on cardboard, stretches a fine, bright vermilion web between them, and sticks torn-edge paper labels alongside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Tight centre, loose petals"><br><strong>Tight centre, loose petals</strong><br>In the picture of a white flower against a blue sky, a small ring of round pins sits at the centre, wrapped thickly in red cotton thread. As the thread stretches out to the petal edges, the web opens up and grows sparser. The tight centre feels heavy, while the large patches of bare cardboard around the rim make the petals feel light.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Fingertips catch the red web"><br><strong>Fingertips catch the red web</strong><br>In the picture of a hand holding a flower, that hand appears in fine pencil lines on textured cardboard. The fingertips pinch a single round gold pin, and red cotton thread stretches from there out to the real flower and leaves. Flat pencil lines meet the real pin and thread right at the fingertips, making the whole stem look as if it has just been lifted up.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't place map pins at random. Put them where a shape bends or splits: petal tips, leaf bases, fingertips. Once those key nodes are pinned down, straight lines between them are enough to recognise the shape, like a few stars joined into a bear constellation. You can map a cat at home the same way: ear tips, nose, and tail tip.
+
+Copy this line:
+
+> Pale, thick cardboard with generous whitespace, mapping the subject at key nodes marked with map pins and connected by a web of vermilion cotton thread, dense at the centre and sparse around the edges, with pin shadows and handwritten paper labels.
+
+**When to use it:** Any photo you can break into parts or relationships works well: a flower stem with leaves, a cold drink with toppings, or a tabletop with a few small objects.
+
+**Formerly:** Red-Thread Relationship Map<br>**Keywords:** Pin nodes · Vermilion string · Relationship mapping · Emergent geometry · Handwritten notes · Dense centre, loose edges
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 087 prompt.
 
-- **What it looks like:** The original is not drawn directly. Its key contours, turns, directions of movement and positions become small pins on natural white board, joined by real vermilion, coral or warm-red string. The strings radiate, converge and form triangles and polygons following the photo's directions and distances, and the geometry that emerges still hints at the original subject. Lines are densest around one core node and thin out toward the edges, leaving plenty of bare board, with visible pin shadows, slack and taut string, crossings and small paper tags. Small, loose handwritten notes, arrows and circles sit beside nodes and at crossings, like research notes.
-- **Keywords:** Pin nodes · Vermilion string · Relationship mapping · Emergent geometry · Handwritten notes · Dense centre, loose edges
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
